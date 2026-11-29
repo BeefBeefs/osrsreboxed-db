@@ -13,7 +13,7 @@ a pattern is too tight.
 Template-derived slugs (opens/opens2/receives/gives) are exact and are not
 listed here.
 
-1129 inferred steps, 3371 left as prose.
+1129 inferred steps, 3372 left as prose.
 
 
 INFERRED condition  (228 steps, 90 distinct)
@@ -1228,7 +1228,7 @@ INFERRED teleport  (308 steps, 161 distinct)
         npcs:   Witch's House
 
 
-UNMATCHED  (3371 steps, 2083 distinct) -- still prose, no action key
+UNMATCHED  (3372 steps, 2084 distinct) -- still prose, no action key
 ------------------------------------------------------------------------
   [159] Congratulations! Quest complete!
         npcs:   A Kingdom Divided, A Porcine of Interest, A Ruff Situation, +139 more
@@ -5004,6 +5004,8 @@ UNMATCHED  (3371 steps, 2083 distinct) -- still prose, no action key
         npcs:   The Fremennik Trials
   [  1] Enter a possible translation for a word you've found:
         npcs:   The Garden of Death
+  [  1] Following dialogue is carried on from whatever the last scout was:
+        npcs:   The General's Shadow
   [  1] Note: The option to skip the cutscene only appears in Leagues and Community Event worlds.
         npcs:   The Giant Dwarf
   [  1] Continues below at "Identify yourself, human!"

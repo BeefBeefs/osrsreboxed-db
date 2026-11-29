@@ -113797,6 +113797,99 @@
       ]
     }
   },
+  "Transcript:The General's Shadow": {
+    "source": {
+      "page": "Transcript:The General's Shadow",
+      "revision": 15404138
+    },
+    "participants": [
+      "General Khazard",
+      "Scout (Falador)",
+      "Scout (Shantay Pass)",
+      "Scout (Tai Bwo Wannai)",
+      "Scout (Tree Gnome Stronghold)",
+      "Sin Seer"
+    ],
+    "sections": {
+      "starting-the-miniquest": [
+        "Starting the miniquest"
+      ],
+      "starting-the-miniquest-talking-to-khazard-again": [
+        "Starting the miniquest",
+        "Talking to Khazard again"
+      ],
+      "talking-to-sin-seer": [
+        "Talking to Sin Seer"
+      ],
+      "talking-to-sin-seer-talking-to-the-sin-seer-after-getting-the-note": [
+        "Talking to Sin Seer",
+        "Talking to the Sin Seer after getting the note"
+      ],
+      "returning-to-khazard": [
+        "Returning to Khazard"
+      ],
+      "returning-to-khazard-speaking-to-khazard-again": [
+        "Returning to Khazard",
+        "Speaking to Khazard again"
+      ],
+      "the-four-scouts-talking-to-a-scout-without-ghostly-robes": [
+        "The four scouts",
+        "Talking to a scout without ghostly robes"
+      ],
+      "the-four-scouts-scout-east-of-tai-bwo-wannai": [
+        "The four scouts",
+        "Scout east of Tai Bwo Wannai"
+      ],
+      "the-four-scouts-scout-south-of-the-tree-gnome-stronghold": [
+        "The four scouts",
+        "Scout south of the Tree Gnome Stronghold"
+      ],
+      "the-four-scouts-scout-near-falador": [
+        "The four scouts",
+        "Scout near Falador"
+      ],
+      "the-four-scouts-scout-at-the-shantay-pass": [
+        "The four scouts",
+        "Scout at the Shantay Pass"
+      ],
+      "the-four-scouts-when-the-last-scout-is-found": [
+        "The four scouts",
+        "When the last scout is found"
+      ],
+      "the-four-scouts-talking-to-a-scout-again": [
+        "The four scouts",
+        "Talking to a scout again"
+      ],
+      "talking-to-khazard-after-finding-all-of-the-scouts": [
+        "Talking to Khazard after finding all of the scouts"
+      ],
+      "talking-to-khazard-again": [
+        "Talking to Khazard again"
+      ],
+      "talking-to-khazard-again-talking-to-a-scout-after-receiving-the-severed-leg": [
+        "Talking to Khazard again",
+        "Talking to a scout after receiving the severed leg"
+      ],
+      "entering-the-crevice-in-the-goblin-caves": [
+        "Entering the crevice in the Goblin Caves"
+      ],
+      "entering-the-crevice-in-the-goblin-caves-trying-to-enter-the-crevice-without-the-severed-leg": [
+        "Entering the crevice in the Goblin Caves",
+        "Trying to enter the crevice without the severed leg"
+      ],
+      "entering-the-crevice-in-the-goblin-caves-defeating-bouncer": [
+        "Entering the crevice in the Goblin Caves",
+        "Defeating Bouncer"
+      ],
+      "talking-to-khazard-after-killing-bouncer-s-ghost": [
+        "Talking to Khazard after killing Bouncer's ghost"
+      ],
+      "talking-to-khazard-after-killing-bouncer-s-ghost-talking-to-a-scout-after-killing-bouncer-s-ghost": [
+        "Talking to Khazard after killing Bouncer's ghost",
+        "Talking to a scout after killing Bouncer's ghost"
+      ]
+    }
+  },
   "Transcript:The Giant Dwarf": {
     "source": {
       "page": "Transcript:The Giant Dwarf",
