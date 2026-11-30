@@ -119888,6 +119888,16 @@
       "slaying-count-draynor-upon-killing-count-draynor": [
         "Slaying Count Draynor",
         "Upon killing Count Draynor"
+      ],
+      "dr-harlow-after-giving-the-beer": [
+        "Dr Harlow",
+        "Talking to him again",
+        "Capture: talking again after the beer"
+      ],
+      "dr-harlow-using-a-beer-on-him": [
+        "Dr Harlow",
+        "Talking to him again",
+        "Capture: using a beer on him"
       ]
     }
   },
