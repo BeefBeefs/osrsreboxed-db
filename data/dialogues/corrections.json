@@ -7159,5 +7159,45 @@
         ]
       }
     ]
+  },
+  "Tribal Totem": {
+    "reason": "Cromperty's menu during the quest names the Rune Essence Mine (capture 106061, tick 16160), and the player's line follows the option. A correction rather than a source line: the option borrows its steps from Wizard Cromperty's page by its Wiki wording, and renaming it there would also change the teleport step's id.",
+    "sources": [
+      "RSProx capture 20261110T052324-57eba26 (local import 106061, revision 242, SHA-256 1b5d9cea407da226e840618b789e05b0c4f679f9b1dbc902cf9f1f8e032d784f)"
+    ],
+    "base_sha256": "b789261ea4d8ac2ab8f772c8e3976a109a4484dc17c526ef4ee510060b1b2992",
+    "audited_sha256": "45172a50a0bbd9220033d0884c8998c1bfadb132d4434351f33d0767db2d0a13",
+    "changes": [
+      {
+        "path": [
+          "records",
+          "Tribal Totem",
+          "variants",
+          "investigating-the-gpdt-depot-talking-to-wizard-cromperty",
+          2,
+          "options",
+          2,
+          "text"
+        ],
+        "expected": "2ebb924f78192ab255e96206f88fd131c75a63c994e46666f0927ac2ed0d22d2",
+        "value": "Can you teleport me to the Rune Essence Mine?"
+      },
+      {
+        "path": [
+          "records",
+          "Tribal Totem",
+          "variants",
+          "investigating-the-gpdt-depot-talking-to-wizard-cromperty",
+          2,
+          "options",
+          2,
+          "steps",
+          0,
+          "player"
+        ],
+        "expected": "2ebb924f78192ab255e96206f88fd131c75a63c994e46666f0927ac2ed0d22d2",
+        "value": "Can you teleport me to the Rune Essence Mine?"
+      }
+    ]
   }
 }

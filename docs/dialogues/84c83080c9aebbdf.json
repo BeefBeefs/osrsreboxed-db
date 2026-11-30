@@ -3,7 +3,7 @@
   "variants": {
     "standard-dialogue": [
       {
-        "npc": "Hello there. My name is Cromperty. I am a Wizard, and an inventor."
+        "npc": "Hello there. My name is Cromperty. I am a wizard, and an inventor."
       },
       {
         "type": "choice",

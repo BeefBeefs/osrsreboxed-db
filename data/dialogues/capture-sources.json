@@ -6012,5 +6012,41 @@
         "text": "** '''Undor:''' Repair the damage of course, [laddie/lassie]. Now I should be able to fix the issue no problem. The only thing I'm missing is the right tools. That's where you come in."
       }
     ]
+  },
+  "Tribal Totem": {
+    "revision": 15263239,
+    "reason": "The start prompt and Cromperty's greeting as a whole revision 242 run of the quest sends them (ticks 15978 and 16139).",
+    "sources": [
+      "RSProx capture 20261110T052324-57eba26 (local import 106061, revision 242, SHA-256 1b5d9cea407da226e840618b789e05b0c4f679f9b1dbc902cf9f1f8e032d784f)",
+      "Transcript:Tribal Totem revision 15263239 as cached; all other lines are parsed unchanged"
+    ],
+    "lines": [
+      {
+        "line": 17,
+        "sha256": "ccf3e61360835d1a3f849c249934e1ec59e88dcdb2f13ee3c107c887eca9f063",
+        "text": "** {{tselect|Start the Tribal Totem quest?}}"
+      },
+      {
+        "line": 88,
+        "sha256": "56069d8ef8cd3e915666eb2029bdadc83df1b651f1832beccbc6fed0ab516d49",
+        "text": "* '''Wizard Cromperty:''' Hello there. My name is Cromperty. I am a wizard, and an inventor."
+      }
+    ]
+  },
+  "Wizard Cromperty": {
+    "revision": 15321972,
+    "reason": "Cromperty's greeting as the captures send it, with a lower-case 'wizard'.",
+    "sources": [
+      "RSProx capture 20261110T052324-57eba26 (local import 106061, revision 242, SHA-256 1b5d9cea407da226e840618b789e05b0c4f679f9b1dbc902cf9f1f8e032d784f)",
+      "RSProx captures 20261031T165049-df49f48 (SHA-256 0fefa53a2907bb2ef42b63fb361a9e0f7bf22a48ed039db614762d78a37ce2c7) and 20261031T200653-df49f48 (SHA-256 de689d9f6c510db757f814d96c7ad4f84edce0e2ff6ed30c4426db8093ba1d1e)",
+      "Transcript:Wizard Cromperty revision 15321972 as cached; all other lines are parsed unchanged"
+    ],
+    "lines": [
+      {
+        "line": 5,
+        "sha256": "56069d8ef8cd3e915666eb2029bdadc83df1b651f1832beccbc6fed0ab516d49",
+        "text": "* '''Wizard Cromperty:''' Hello there. My name is Cromperty. I am a wizard, and an inventor."
+      }
+    ]
   }
 }
