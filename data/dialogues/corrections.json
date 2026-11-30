@@ -2663,113 +2663,384 @@
     ]
   },
   "X Marks the Spot": {
-    "reason": "Retain captured start menus, scroll handover and Veos continuations.",
+    "reason": "Retain captured start menus, scroll handover and Veos continuations, and the wording and menus the quest's live playthroughs send.",
     "sources": [
-      "https://github.com/RSPSApp/tsps/commit/062768d56aac9c98e726f582bf8e90411644b1d3"
+      "https://github.com/RSPSApp/tsps/commit/062768d56aac9c98e726f582bf8e90411644b1d3",
+      "RSProx capture 20260815T221841-59bcb26 (revision 240, SHA-256 8d647a391d297f849dd404257107e27700ee9d77b74166720d38462f1d623358): not-visited start and menus, first-clue help, casket dig",
+      "RSProx capture 20261016T092607-df49f48 (revision 241, SHA-256 cf63657e66965e61ec7a16284590d45bc1121a01c97b98d254e5a19c853e28af): visited start prompt, mid-quest menu, casket Open",
+      "RSProx capture 20261022T184907-d0ad0dc (revision 241, SHA-256 f9073360630928ae1550aa4e8631fa390a27dd33a2bc8fe06332a300f9386272): visited start, casket used on Veos",
+      "'Tell me more about Great Kourend.' replies are Transcript:Veos's; no capture picks that option"
     ],
     "base_sha256": "af660b6474336365f78ee6f7f71be576bd668eee44e7d991466b519dc5e2bfaa",
-    "audited_sha256": "8eed3eaaa1e6c298178c13efd67627faee95344f6bad1cc9e82ae7f2a55f790c",
+    "audited_sha256": "d687866e799b387ec5da9dbd723f59663fc5b77227e2da78bceac2520e7544af",
     "changes": [
       {
         "path": [
           "records",
           "X Marks the Spot",
           "variants",
-          "starting-off-if-the-player-has-not-visited-great-kourend-before",
-          1,
-          "options",
-          0,
-          "steps",
-          7,
-          "options",
-          0,
-          "steps"
+          "starting-off-if-the-player-has-not-visited-great-kourend-before"
         ],
-        "expected": "e714ea7237f521de07fade782b103e43bd2e0aefaf98a2840b016f0a688a6aae",
+        "expected": "61a48567e27d7e90cff494c941802107f78e575788ad0f9314c236bfbd5fcb60",
         "value": [
-          {
-            "player": "Can I help?"
-          },
           {
             "type": "line",
             "speaker": "Veos",
-            "text": "Hmmm. Maybe you can. You probably know this area better than I do. You might be able to work the scroll out. I'll be able to reward you if you help."
+            "text": "Hello there."
           },
           {
             "type": "choice",
             "options": [
               {
-                "text": "Yes.",
+                "text": "Who are you?",
                 "steps": [
                   {
-                    "player": "Sounds good, what should I do?"
-                  },
-                  {
-                    "type": "condition",
-                    "text": "If the player does not have any free inventory space:",
-                    "steps": [
-                      {
-                        "type": "call",
-                        "branch": "A8qY2A"
-                      }
-                    ],
-                    "id": "eWfCON"
-                  },
-                  {
-                    "type": "condition",
-                    "text": "If the player has a free inventory space:",
-                    "steps": [
-                      {
-                        "type": "line",
-                        "speaker": "Veos",
-                        "text": "Take this scroll. It should lead you to the treasure I seek. Once you've found it, meet me at my ship. It's docked at the northernmost pier in Port Sarim."
-                      },
-                      {
-                        "type": "message",
-                        "text": "Veos has given you a scroll.",
-                        "id": "vNA0zu"
-                      },
-                      {
-                        "player": "Awesome. Anything else I should know?"
-                      },
-                      {
-                        "type": "line",
-                        "speaker": "Veos",
-                        "text": "You'll probably want a spade, I find they're pretty much always needed when it comes to hunting treasure. Check the general store if you don't have one. If you need any extra help, just let me know."
-                      },
-                      {
-                        "type": "line",
-                        "speaker": "Veos",
-                        "text": "I'll be sticking around here a little longer before heading back to my ship. If you need extra guidance with anything, just let me know and I'll see what I can do."
-                      },
-                      {
-                        "player": "Okay, thanks Veos."
-                      },
-                      {
-                        "type": "line",
-                        "speaker": "Veos",
-                        "text": "Good luck."
-                      }
-                    ],
-                    "id": "ds0BER"
-                  }
-                ]
-              },
-              {
-                "text": "No.",
-                "steps": [
-                  {
-                    "player": "I'm good thanks."
+                    "player": "Who are you?"
                   },
                   {
                     "type": "line",
                     "speaker": "Veos",
-                    "text": "Fair enough. I'll be here if you change your mind."
+                    "text": "The name's Veos. I'm a treasure hunter from the wonderous Kingdom of Great Kourend."
+                  },
+                  {
+                    "player": "Great Kourend? Where's that?"
+                  },
+                  {
+                    "type": "line",
+                    "speaker": "Veos",
+                    "text": "Across the sea to the far west. It is a truly magnificent place."
+                  },
+                  {
+                    "player": "Interesting. So what brings you to Lumbridge?"
+                  },
+                  {
+                    "type": "line",
+                    "speaker": "Veos",
+                    "text": "I am here on a bit of a hunt. The hunt for treasure. Back in my home of Great Kourend I came across a scroll. I believe it will lead me to something of great value."
+                  },
+                  {
+                    "type": "line",
+                    "speaker": "Veos",
+                    "text": "Alas, I've hit a bit of a blocker. The scroll has led me here but as I don't really know the area, I'm not sure what to do next."
+                  },
+                  {
+                    "type": "choice",
+                    "options": [
+                      {
+                        "text": "Can I help?",
+                        "steps": [
+                          {
+                            "player": "Can I help?"
+                          },
+                          {
+                            "type": "line",
+                            "speaker": "Veos",
+                            "text": "Hmmm. Maybe you can. You probably know this area better than I do. You might be able to work the scroll out. I'll be able to reward you if you help."
+                          },
+                          {
+                            "type": "choice",
+                            "options": [
+                              {
+                                "text": "Yes.",
+                                "steps": [
+                                  {
+                                    "player": "Sounds good, what should I do?"
+                                  },
+                                  {
+                                    "type": "condition",
+                                    "text": "If the player does not have any free inventory space:",
+                                    "steps": [
+                                      {
+                                        "type": "call",
+                                        "branch": "A8qY2A"
+                                      }
+                                    ],
+                                    "id": "eWfCON"
+                                  },
+                                  {
+                                    "type": "condition",
+                                    "text": "If the player has a free inventory space:",
+                                    "steps": [
+                                      {
+                                        "type": "line",
+                                        "speaker": "Veos",
+                                        "text": "Take this scroll. It should lead you to the treasure I seek. Once you've found it, meet me at my ship. It's docked at the northernmost pier in Port Sarim."
+                                      },
+                                      {
+                                        "type": "message",
+                                        "text": "Veos has given you a scroll.",
+                                        "id": "vNA0zu"
+                                      },
+                                      {
+                                        "player": "Awesome. Anything else I should know?"
+                                      },
+                                      {
+                                        "type": "line",
+                                        "speaker": "Veos",
+                                        "text": "You'll probably want a spade, I find they're pretty much always needed when it comes to hunting treasure. Check the general store if you don't have one."
+                                      },
+                                      {
+                                        "type": "line",
+                                        "speaker": "Veos",
+                                        "text": "I'll be sticking around here a little longer before heading back to my ship. If you need extra guidance with anything, just let me know and I'll see what I can do."
+                                      },
+                                      {
+                                        "type": "choice",
+                                        "options": [
+                                          {
+                                            "text": "Okay, thanks Veos.",
+                                            "steps": [
+                                              {
+                                                "player": "Okay, thanks Veos."
+                                              },
+                                              {
+                                                "type": "line",
+                                                "speaker": "Veos",
+                                                "text": "Good luck."
+                                              }
+                                            ]
+                                          },
+                                          {
+                                            "text": "Tell me more about Great Kourend.",
+                                            "steps": [
+                                              {
+                                                "player": "Tell me more about Great Kourend."
+                                              },
+                                              {
+                                                "type": "line",
+                                                "speaker": "Veos",
+                                                "text": "Great Kourend is a magnificent kingdom comprising of five cities. They are the cities of Arceuus, Lovakengj, Shayzien, Piscarilius and Hosidius. Each city is ruled by one of the five houses of Kourend."
+                                              },
+                                              {
+                                                "type": "line",
+                                                "speaker": "Veos",
+                                                "text": "At one time, the kingdom as a whole was ruled over by a king or queen that the five houses answered to."
+                                              },
+                                              {
+                                                "type": "line",
+                                                "speaker": "Veos",
+                                                "text": "However, since the last King died 20 years ago, the kingdom has instead been ruled by the Kourend Council."
+                                              }
+                                            ]
+                                          }
+                                        ]
+                                      }
+                                    ],
+                                    "id": "ds0BER"
+                                  }
+                                ]
+                              },
+                              {
+                                "text": "No.",
+                                "steps": [
+                                  {
+                                    "player": "I'm good thanks."
+                                  },
+                                  {
+                                    "type": "line",
+                                    "speaker": "Veos",
+                                    "text": "Fair enough. I'll be here if you change your mind."
+                                  }
+                                ]
+                              }
+                            ],
+                            "prompt": "Start the X Marks the Spot quest?"
+                          }
+                        ]
+                      },
+                      {
+                        "text": "Well good luck with it.",
+                        "steps": [
+                          {
+                            "player": "Well good luck with it."
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "text": "I'm looking for a quest.",
+                "steps": [
+                  {
+                    "type": "line",
+                    "speaker": "Veos",
+                    "text": "Hmmm. Well now that you mention it, I could do with some help. The name's Veos. I'm a treasure hunter from the wonderous Kingdom of Great Kourend."
+                  },
+                  {
+                    "player": "Great Kourend? Where's that?"
+                  },
+                  {
+                    "type": "jump",
+                    "id": "yEQ3ts",
+                    "steps": [
+                      {
+                        "type": "line",
+                        "speaker": "Veos",
+                        "text": "Across the sea to the far west. It is a truly magnificent place."
+                      },
+                      {
+                        "player": "Interesting. So what brings you to Lumbridge?"
+                      },
+                      {
+                        "type": "line",
+                        "speaker": "Veos",
+                        "text": "I am here on a bit of a hunt. The hunt for treasure. Back in my home of Great Kourend I came across a scroll. I believe it will lead me to something of great value."
+                      },
+                      {
+                        "type": "line",
+                        "speaker": "Veos",
+                        "text": "Alas, I've hit a bit of a blocker. The scroll has led me here but as I don't really know the area, I'm not sure what to do next."
+                      },
+                      {
+                        "type": "choice",
+                        "options": [
+                          {
+                            "text": "Can I help?",
+                            "steps": [
+                              {
+                                "player": "Can I help?"
+                              },
+                              {
+                                "type": "line",
+                                "speaker": "Veos",
+                                "text": "Hmmm. Maybe you can. You probably know this area better than I do. You might be able to work the scroll out. I'll be able to reward you if you help."
+                              },
+                              {
+                                "type": "choice",
+                                "options": [
+                                  {
+                                    "text": "Yes.",
+                                    "steps": [
+                                      {
+                                        "player": "Sounds good, what should I do?"
+                                      },
+                                      {
+                                        "type": "condition",
+                                        "text": "If the player does not have any free inventory space:",
+                                        "steps": [
+                                          {
+                                            "type": "call",
+                                            "branch": "A8qY2A"
+                                          }
+                                        ],
+                                        "id": "eWfCON"
+                                      },
+                                      {
+                                        "type": "condition",
+                                        "text": "If the player has a free inventory space:",
+                                        "steps": [
+                                          {
+                                            "type": "line",
+                                            "speaker": "Veos",
+                                            "text": "Take this scroll. It should lead you to the treasure I seek. Once you've found it, meet me at my ship. It's docked at the northernmost pier in Port Sarim."
+                                          },
+                                          {
+                                            "type": "message",
+                                            "text": "Veos has given you a scroll.",
+                                            "id": "vNA0zu"
+                                          },
+                                          {
+                                            "player": "Awesome. Anything else I should know?"
+                                          },
+                                          {
+                                            "type": "line",
+                                            "speaker": "Veos",
+                                            "text": "You'll probably want a spade, I find they're pretty much always needed when it comes to hunting treasure. Check the general store if you don't have one."
+                                          },
+                                          {
+                                            "type": "line",
+                                            "speaker": "Veos",
+                                            "text": "I'll be sticking around here a little longer before heading back to my ship. If you need extra guidance with anything, just let me know and I'll see what I can do."
+                                          },
+                                          {
+                                            "type": "choice",
+                                            "options": [
+                                              {
+                                                "text": "Okay, thanks Veos.",
+                                                "steps": [
+                                                  {
+                                                    "player": "Okay, thanks Veos."
+                                                  },
+                                                  {
+                                                    "type": "line",
+                                                    "speaker": "Veos",
+                                                    "text": "Good luck."
+                                                  }
+                                                ]
+                                              },
+                                              {
+                                                "text": "Tell me more about Great Kourend.",
+                                                "steps": [
+                                                  {
+                                                    "player": "Tell me more about Great Kourend."
+                                                  },
+                                                  {
+                                                    "type": "line",
+                                                    "speaker": "Veos",
+                                                    "text": "Great Kourend is a magnificent kingdom comprising of five cities. They are the cities of Arceuus, Lovakengj, Shayzien, Piscarilius and Hosidius. Each city is ruled by one of the five houses of Kourend."
+                                                  },
+                                                  {
+                                                    "type": "line",
+                                                    "speaker": "Veos",
+                                                    "text": "At one time, the kingdom as a whole was ruled over by a king or queen that the five houses answered to."
+                                                  },
+                                                  {
+                                                    "type": "line",
+                                                    "speaker": "Veos",
+                                                    "text": "However, since the last King died 20 years ago, the kingdom has instead been ruled by the Kourend Council."
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          }
+                                        ],
+                                        "id": "ds0BER"
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "text": "No.",
+                                    "steps": [
+                                      {
+                                        "player": "I'm good thanks."
+                                      },
+                                      {
+                                        "type": "line",
+                                        "speaker": "Veos",
+                                        "text": "Fair enough. I'll be here if you change your mind."
+                                      }
+                                    ]
+                                  }
+                                ],
+                                "prompt": "Start the X Marks the Spot quest?"
+                              }
+                            ]
+                          },
+                          {
+                            "text": "Well good luck with it.",
+                            "steps": [
+                              {
+                                "player": "Well good luck with it."
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "text": "I have to go.",
+                "steps": [
+                  {
+                    "player": "I have to go."
                   }
                 ]
               }
-            ],
-            "prompt": "Start the X Marks the Spot quest?"
+            ]
           }
         ]
       },
@@ -2778,28 +3049,22 @@
           "records",
           "X Marks the Spot",
           "variants",
-          "starting-off-if-the-player-has-not-visited-great-kourend-before",
-          1,
-          "options",
-          1,
-          "steps",
-          2,
-          "steps"
+          "starting-off-if-the-player-has-visited-great-kourend-before"
         ],
-        "expected": "89e7c7f67b6c9575fbc0e757ae0cedc6094dbb1839576f1006eb5f2589dcfd5b",
+        "expected": "829f59c993f996b9f30f1f25fdb27c6daac03b35ff4cabcf28960bb172f1084f",
         "value": [
           {
             "type": "line",
             "speaker": "Veos",
-            "text": "Across the sea to the far west. It is a truly magnificent place."
+            "text": "Hello there."
           },
           {
-            "player": "Interesting. So what brings you to Lumbridge?"
+            "player": "Hello Veos. What brings you to Lumbridge?"
           },
           {
             "type": "line",
             "speaker": "Veos",
-            "text": "I'm here on a bit of a hunt. The hunt for treasure. Back in my home of Great Kourend, I came across a scroll. I believe it will lead me to something of great value."
+            "text": "I'm here on a bit of a treasure hunt. Back in Kourend I came across a scroll. I believe it will lead me to something of great value."
           },
           {
             "type": "line",
@@ -2838,7 +3103,7 @@
                                 "branch": "A8qY2A"
                               }
                             ],
-                            "id": "eWfCON"
+                            "id": "mr8wL6"
                           },
                           {
                             "type": "condition",
@@ -2852,7 +3117,7 @@
                               {
                                 "type": "message",
                                 "text": "Veos has given you a scroll.",
-                                "id": "vNA0zu"
+                                "id": "6c4VUj"
                               },
                               {
                                 "player": "Awesome. Anything else I should know?"
@@ -2860,7 +3125,7 @@
                               {
                                 "type": "line",
                                 "speaker": "Veos",
-                                "text": "You'll probably want a spade, I find they're pretty much always needed when it comes to hunting treasure. Check the general store if you don't have one. If you need any extra help, just let me know."
+                                "text": "You'll probably want a spade, I find they're pretty much always needed when it comes to hunting treasure. Check the general store if you don't have one."
                               },
                               {
                                 "type": "line",
@@ -2876,7 +3141,7 @@
                                 "text": "Good luck."
                               }
                             ],
-                            "id": "ds0BER"
+                            "id": "XcCOzz"
                           }
                         ]
                       },
@@ -2907,6 +3172,583 @@
                 ]
               }
             ]
+          }
+        ]
+      },
+      {
+        "path": [
+          "records",
+          "X Marks the Spot",
+          "variants",
+          "starting-off-talking-to-veos-again-if-the-player-previously-did-not-have-inventory-space-for-the-treasure-scroll"
+        ],
+        "expected": "ccc33a2de6d95166f040848faabc4fb75919d70048123f7ad8b418f58085bec1",
+        "value": [
+          {
+            "type": "line",
+            "speaker": "Veos",
+            "text": "Ready to help with this treasure hunt?"
+          },
+          {
+            "player": "What do you need me to do?"
+          },
+          {
+            "type": "condition",
+            "text": "If the player does not have any free inventory space:",
+            "steps": [
+              {
+                "type": "call",
+                "branch": "A8qY2A"
+              }
+            ],
+            "id": "72KzXR"
+          },
+          {
+            "type": "condition",
+            "text": "If the player has a free inventory space:",
+            "steps": [
+              {
+                "type": "line",
+                "speaker": "Veos",
+                "text": "Take this scroll. It should lead you to the treasure I seek. Once you've found it, meet me at my ship. It's docked at the northernmost pier in Port Sarim."
+              },
+              {
+                "type": "message",
+                "text": "Veos has given you a scroll.",
+                "id": "6c4VUj"
+              },
+              {
+                "player": "Awesome. Anything else I should know?"
+              },
+              {
+                "type": "line",
+                "speaker": "Veos",
+                "text": "You'll probably want a spade, I find they're pretty much always needed when it comes to hunting treasure. Check the general store if you don't have one."
+              },
+              {
+                "type": "line",
+                "speaker": "Veos",
+                "text": "I'll be sticking around here a little longer before heading back to my ship. If you need extra guidance with anything, just let me know and I'll see what I can do."
+              },
+              {
+                "player": "Okay, thanks Veos."
+              },
+              {
+                "type": "line",
+                "speaker": "Veos",
+                "text": "Good luck."
+              }
+            ],
+            "id": "pohdnC"
+          }
+        ]
+      },
+      {
+        "path": [
+          "records",
+          "X Marks the Spot",
+          "variants",
+          "talking-to-veos-after-receiving-the-first-clue"
+        ],
+        "expected": "cdbbaa3af569c8e77aa3e9ce72ceb98bed69b282184f1086a9da404842d65596",
+        "value": [
+          {
+            "type": "line",
+            "speaker": "Veos",
+            "text": "Hello there."
+          },
+          {
+            "player": "Hello Veos."
+          },
+          {
+            "type": "choice",
+            "options": [
+              {
+                "text": "Let's talk about my quest.",
+                "steps": [
+                  {
+                    "player": "Let's talk about my quest."
+                  },
+                  {
+                    "type": "line",
+                    "speaker": "Veos",
+                    "text": "How's the treasure hunt going?"
+                  },
+                  {
+                    "type": "choice",
+                    "options": [
+                      {
+                        "text": "I could do with some extra help.",
+                        "steps": [
+                          {
+                            "player": "I could do with some extra help."
+                          },
+                          {
+                            "type": "message",
+                            "text": "You show the scroll to Veos.",
+                            "id": "LwCVJ0"
+                          },
+                          {
+                            "type": "line",
+                            "speaker": "Veos",
+                            "text": "This is the scroll I gave you. I don't know how to solve it I'm afraid. Maybe look for someone called Bob?"
+                          }
+                        ]
+                      },
+                      {
+                        "text": "I'm still working on it.",
+                        "steps": [
+                          {
+                            "player": "I'm still working on it."
+                          },
+                          {
+                            "type": "condition",
+                            "text": "If the player talks to Veos in Lumbridge:",
+                            "steps": [
+                              {
+                                "type": "line",
+                                "speaker": "Veos",
+                                "text": "Well keep at it. Once you've found the treasure, meet me at my ship. It's docked at the northernmost pier in Port Sarim."
+                              },
+                              {
+                                "type": "end"
+                              }
+                            ],
+                            "id": "oANzOg"
+                          },
+                          {
+                            "type": "condition",
+                            "text": "If the player talks to Veos in Port Sarim:",
+                            "steps": [
+                              {
+                                "type": "call",
+                                "branch": "2wx_K_"
+                              }
+                            ],
+                            "id": "1c5uQl"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "text": "Tell me more about Great Kourend.",
+                "steps": [
+                  {
+                    "player": "Tell me more about Great Kourend."
+                  },
+                  {
+                    "type": "line",
+                    "speaker": "Veos",
+                    "text": "Great Kourend is a magnificent kingdom comprising of five cities. They are the cities of Arceuus, Lovakengj, Shayzien, Piscarilius and Hosidius. Each city is ruled by one of the five houses of Kourend."
+                  },
+                  {
+                    "type": "line",
+                    "speaker": "Veos",
+                    "text": "At one time, the kingdom as a whole was ruled over by a king or queen that the five houses answered to."
+                  },
+                  {
+                    "type": "line",
+                    "speaker": "Veos",
+                    "text": "However, since the last King died 20 years ago, the kingdom has instead been ruled by the Kourend Council."
+                  }
+                ]
+              },
+              {
+                "text": "See you later.",
+                "steps": [
+                  {
+                    "player": "See you later."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "path": [
+          "records",
+          "X Marks the Spot",
+          "variants",
+          "talking-to-veos-after-receiving-the-second-clue"
+        ],
+        "expected": "161eb406d097e4d5147dcf3deffb4b84fa6d5c23c3c583c5c6ed357e21224dc7",
+        "value": [
+          {
+            "type": "line",
+            "speaker": "Veos",
+            "text": "Hello there."
+          },
+          {
+            "player": "Hello Veos."
+          },
+          {
+            "type": "choice",
+            "options": [
+              {
+                "text": "Let's talk about my quest.",
+                "steps": [
+                  {
+                    "player": "Let's talk about my quest."
+                  },
+                  {
+                    "type": "line",
+                    "speaker": "Veos",
+                    "text": "How's the treasure hunt going?"
+                  },
+                  {
+                    "type": "choice",
+                    "options": [
+                      {
+                        "text": "I could do with some extra help.",
+                        "steps": [
+                          {
+                            "type": "message",
+                            "text": "You show the scroll to Veos.",
+                            "id": "o1ZFeh"
+                          },
+                          {
+                            "type": "line",
+                            "speaker": "Veos",
+                            "text": "Looks like a map to me. I'd assume the X marks where you need to go."
+                          }
+                        ]
+                      },
+                      {
+                        "text": "I'm still working on it.",
+                        "steps": [
+                          {
+                            "player": "I'm still working on it."
+                          },
+                          {
+                            "type": "jump",
+                            "id": "QDerlm",
+                            "steps": [
+                              {
+                                "type": "call",
+                                "branch": "jump-4d0d79ebf9a7d483"
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "text": "Tell me more about Great Kourend.",
+                "steps": [
+                  {
+                    "player": "Tell me more about Great Kourend."
+                  },
+                  {
+                    "type": "line",
+                    "speaker": "Veos",
+                    "text": "Great Kourend is a magnificent kingdom comprising of five cities. They are the cities of Arceuus, Lovakengj, Shayzien, Piscarilius and Hosidius. Each city is ruled by one of the five houses of Kourend."
+                  },
+                  {
+                    "type": "line",
+                    "speaker": "Veos",
+                    "text": "At one time, the kingdom as a whole was ruled over by a king or queen that the five houses answered to."
+                  },
+                  {
+                    "type": "line",
+                    "speaker": "Veos",
+                    "text": "However, since the last King died 20 years ago, the kingdom has instead been ruled by the Kourend Council."
+                  }
+                ]
+              },
+              {
+                "text": "See you later.",
+                "steps": [
+                  {
+                    "player": "See you later."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "path": [
+          "records",
+          "X Marks the Spot",
+          "variants",
+          "talking-to-veos-after-receiving-the-third-clue"
+        ],
+        "expected": "84aa9d59bd7b30d6dba5d5fec88a142c9aedfcd2037aed4228843129d365346f",
+        "value": [
+          {
+            "type": "line",
+            "speaker": "Veos",
+            "text": "Hello there."
+          },
+          {
+            "player": "Hello Veos."
+          },
+          {
+            "type": "choice",
+            "options": [
+              {
+                "text": "Let's talk about my quest.",
+                "steps": [
+                  {
+                    "player": "Let's talk about my quest."
+                  },
+                  {
+                    "type": "line",
+                    "speaker": "Veos",
+                    "text": "How's the treasure hunt going?"
+                  },
+                  {
+                    "type": "choice",
+                    "options": [
+                      {
+                        "text": "I could do with some extra help.",
+                        "steps": [
+                          {
+                            "player": "I could do with some extra help."
+                          },
+                          {
+                            "type": "message",
+                            "text": "You show the orb to Veos.",
+                            "id": "lPfEU9"
+                          },
+                          {
+                            "type": "line",
+                            "speaker": "Veos",
+                            "text": "Interesting, these are quite rare. They work using temperature. The closer you are, the hotter the orb."
+                          }
+                        ]
+                      },
+                      {
+                        "text": "I'm still working on it.",
+                        "steps": [
+                          {
+                            "player": "I'm still working on it."
+                          },
+                          {
+                            "type": "condition",
+                            "text": "If the player talks to Veos in Lumbridge:",
+                            "steps": [
+                              {
+                                "type": "call",
+                                "branch": "gLxs8h"
+                              }
+                            ],
+                            "id": "ehKT6E"
+                          },
+                          {
+                            "type": "condition",
+                            "text": "If the player talks to Veos in Port Sarim:",
+                            "steps": [
+                              {
+                                "type": "call",
+                                "branch": "2wx_K_"
+                              }
+                            ],
+                            "id": "aAyWpK"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "text": "Tell me more about Great Kourend.",
+                "steps": [
+                  {
+                    "player": "Tell me more about Great Kourend."
+                  },
+                  {
+                    "type": "line",
+                    "speaker": "Veos",
+                    "text": "Great Kourend is a magnificent kingdom comprising of five cities. They are the cities of Arceuus, Lovakengj, Shayzien, Piscarilius and Hosidius. Each city is ruled by one of the five houses of Kourend."
+                  },
+                  {
+                    "type": "line",
+                    "speaker": "Veos",
+                    "text": "At one time, the kingdom as a whole was ruled over by a king or queen that the five houses answered to."
+                  },
+                  {
+                    "type": "line",
+                    "speaker": "Veos",
+                    "text": "However, since the last King died 20 years ago, the kingdom has instead been ruled by the Kourend Council."
+                  }
+                ]
+              },
+              {
+                "text": "See you later.",
+                "steps": [
+                  {
+                    "player": "See you later."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "path": [
+          "records",
+          "X Marks the Spot",
+          "variants",
+          "talking-to-veos-after-receiving-the-fourth-clue"
+        ],
+        "expected": "418330a4ced2f814074ff594b3676c7210418c8236e081100175df895b906799",
+        "value": [
+          {
+            "type": "line",
+            "speaker": "Veos",
+            "text": "Hello there."
+          },
+          {
+            "player": "Hello Veos."
+          },
+          {
+            "type": "choice",
+            "options": [
+              {
+                "text": "Let's talk about my quest.",
+                "steps": [
+                  {
+                    "player": "Let's talk about my quest."
+                  },
+                  {
+                    "type": "line",
+                    "speaker": "Veos",
+                    "text": "How's the treasure hunt going?"
+                  },
+                  {
+                    "type": "choice",
+                    "options": [
+                      {
+                        "text": "I could do with some extra help.",
+                        "steps": [
+                          {
+                            "player": "I could do with some extra help."
+                          },
+                          {
+                            "type": "message",
+                            "text": "You show the scroll to Veos.",
+                            "id": "J70ben"
+                          },
+                          {
+                            "type": "line",
+                            "speaker": "Veos",
+                            "text": "Ah a cipher, I've seen these before. Try shifting the letters to the left or right. That normally works."
+                          }
+                        ]
+                      },
+                      {
+                        "text": "I'm still working on it.",
+                        "steps": [
+                          {
+                            "player": "I'm still working on it."
+                          },
+                          {
+                            "type": "condition",
+                            "text": "If the player talks to Veos in Lumbridge:",
+                            "steps": [
+                              {
+                                "type": "call",
+                                "branch": "gLxs8h"
+                              }
+                            ],
+                            "id": "Xa8TZn"
+                          },
+                          {
+                            "type": "condition",
+                            "text": "If the player talks to Veos in Port Sarim:",
+                            "steps": [
+                              {
+                                "type": "call",
+                                "branch": "2wx_K_"
+                              }
+                            ],
+                            "id": "nyN23M"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "text": "Tell me more about Great Kourend.",
+                "steps": [
+                  {
+                    "player": "Tell me more about Great Kourend."
+                  },
+                  {
+                    "type": "line",
+                    "speaker": "Veos",
+                    "text": "Great Kourend is a magnificent kingdom comprising of five cities. They are the cities of Arceuus, Lovakengj, Shayzien, Piscarilius and Hosidius. Each city is ruled by one of the five houses of Kourend."
+                  },
+                  {
+                    "type": "line",
+                    "speaker": "Veos",
+                    "text": "At one time, the kingdom as a whole was ruled over by a king or queen that the five houses answered to."
+                  },
+                  {
+                    "type": "line",
+                    "speaker": "Veos",
+                    "text": "However, since the last King died 20 years ago, the kingdom has instead been ruled by the Kourend Council."
+                  }
+                ]
+              },
+              {
+                "text": "See you later.",
+                "steps": [
+                  {
+                    "player": "See you later."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "path": [
+          "records",
+          "X Marks the Spot",
+          "variants",
+          "digging-the-last-clue"
+        ],
+        "expected": "65f7604e8902c2667e7cb4cc4cb286d2d0587519480747d60cc3eeffbea5dacb",
+        "value": [
+          {
+            "type": "message",
+            "text": "You dig up an Ancient Casket. As you do, you hear a faint whispering. You can't make out what it says though...",
+            "id": "TS1Ekm"
+          },
+          {
+            "player": "Hmm... Must have been the wind."
+          },
+          {
+            "player": "Anyway, this must be the treasure that Veos is after. I should take it to him. If I remember right, he's docked at the northernmost pier in Port Sarim."
+          }
+        ]
+      },
+      {
+        "path": [
+          "records",
+          "X Marks the Spot",
+          "variants",
+          "attempting-to-open-the-ancient-casket"
+        ],
+        "expected": "bee3b074c14d31e0af952acdf69af934fc45276472f4e3f61de56ff2ac684b8f",
+        "value": [
+          {
+            "player": "I don't think Veos would want me to open his treasure. I should take it to him. If I remember right, he's docked at the northernmost pier in Port Sarim."
           }
         ]
       }
