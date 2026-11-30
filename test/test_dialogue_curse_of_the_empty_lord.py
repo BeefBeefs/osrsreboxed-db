@@ -1,7 +1,12 @@
 """Curse of the Empty Lord's miniquest transcript is exported and indexed to its ghosts."""
 
+import hashlib
 import json
 from pathlib import Path
+
+import pytest
+
+from scripts.dialogues.update import apply_capture_lines
 
 ROOT = Path(__file__).resolve().parents[1]
 PAGE = "Transcript:Curse of the Empty Lord"
@@ -60,3 +65,34 @@ def test_transcript_is_a_candidate_for_each_ghost():
 def test_cached_source_is_the_reviewed_revision():
     pages = load("data/dialogues/quest-pages.json")
     assert pages[PAGE]["revision"] == 15354024
+
+
+def test_captured_wording_is_layered_over_the_reviewed_revision():
+    source = load("data/dialogues/capture-sources.json")["Curse of the Empty Lord"]
+    page = load("data/dialogues/quest-pages.json")[PAGE]
+    assert source["revision"] == page["revision"]
+    lines = page["wikitext"].splitlines()
+    for fix in source["lines"]:
+        assert hashlib.sha256(lines[fix["line"] - 1].encode()).hexdigest() == fix["sha256"]
+    raw = apply_capture_lines("Curse of the Empty Lord", page["wikitext"], source, page["revision"])
+    assert raw == apply_capture_lines("Curse of the Empty Lord", page["wikitext"], source, page["revision"])
+    with pytest.raises(ValueError, match="Stale dialogue capture source"):
+        apply_capture_lines("Curse of the Empty Lord", page["wikitext"], source, page["revision"] + 1)
+
+
+def test_exported_lines_follow_the_revision_242_capture():
+    record = load("docs/npc-dialogues.json")["Curse of the Empty Lord"]
+    exported = json.dumps(record, ensure_ascii=False)
+    assert "[lad/lass]" not in exported
+    assert "Ah, yer misunderstand me. I wasn't generalising" in exported
+    assert "But the God Wars were another story entirely..." in exported
+    # Both of Kharrim's talks give the Entrana directions with the second line (capture tick 2200).
+    for variant in ("talking-to-kharrim", "talking-to-kharrim-talking-to-kharrim-again"):
+        entrana = [
+            c for c in conditions(record["variants"][variant])
+            if c["text"] == "If Lennissa is in the Entrana church:"
+        ]
+        assert len(entrana) == 1
+        called = record["branches"][entrana[0]["steps"][0]["branch"]]
+        assert called[1]["text"] == "I suggest you search the larger temples to his honour."
+

@@ -5942,5 +5942,39 @@
         "text": ""
       }
     ]
+  },
+  "Curse of the Empty Lord": {
+    "revision": 15354024,
+    "reason": "Wording as the revision 242 capture sends it: Rennard says no 'lad/lass' (tick 1792), Kharrim's Entrana directions end with a second line (tick 2200; the repeat talk uses the same directions) and Viggora capitalises 'God Wars' (tick 3515).",
+    "sources": [
+      "RSProx capture 20261113T055333-d73fc6a (revision 242, SHA-256 c6c83817233007b7bae61ea27875c1673f91d7c5bd187ce5eda34a4de44270ed)",
+      "Transcript:Curse of the Empty Lord revision 15354024 as cached; all other lines are parsed unchanged"
+    ],
+    "lines": [
+      {
+        "line": 236,
+        "sha256": "b9753276700b0fc9767a645091fd13721fa89e7f6c3b7f7944b64a53553e1f65",
+        "text": "** '''Mysterious ghost:''' Ah, yer misunderstand me. I wasn't generalising about the whole dwarf species, I had just stolen a bundle of jewels from a very specific group of dwarves who happened to have an odious stench about them!"
+      },
+      {
+        "line": 353,
+        "sha256": "69c3d7db5feff8582d42c093b6b553b22b55a73995aa53199ad7639ea97bef80",
+        "insert_before": [
+          "*** '''Mysterious ghost:''' I suggest you search the larger temples to his honour."
+        ]
+      },
+      {
+        "line": 374,
+        "sha256": "080092af77423766506a019912a14c92924ee9c748e8ca17e95aacd022836365",
+        "insert_before": [
+          "** '''Mysterious ghost:''' I suggest you search the larger temples to his honour."
+        ]
+      },
+      {
+        "line": 638,
+        "sha256": "c505782a2f9411a7b6c3299caedf5f08465e22dfc32385074dc73ab56232044c",
+        "text": "** '''Mysterious ghost:''' But the God Wars were another story entirely..."
+      }
+    ]
   }
 }
