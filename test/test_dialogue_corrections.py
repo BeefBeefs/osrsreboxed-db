@@ -2690,9 +2690,18 @@ def test_elnock_follow_up_menus_and_kit_follow_captures_67_and_1104():
     opening = before[6]
     assert texts(opening)[2:4] == ["Can I catch these implings then?", wheat]
     follow_up = opening["options"][2]["steps"][-1]
-    assert texts(follow_up) == [jars, imps, equipment, ask]
+    buy = "Can I buy a few impling jars?"
+    assert texts(follow_up) == [jars, imps, equipment, ask, buy]
     after_equipment = follow_up["options"][2]["steps"][-1]
-    assert texts(after_equipment) == [jars, imps, ask, thanks]
+    assert texts(after_equipment) == [jars, imps, ask, buy, thanks]
+    for option in (follow_up["options"][4], after_equipment["options"][3]):
+        assert option["steps"] == [{"type": "call", "branch": "elnock:buy-jars"}]
+    # The same purchase steps as the later menu's own option.
+    later = record["variants"][
+        "standard-dialogue-after-learning-how-to-catch-implings-from-elnock"
+    ][2]["options"][5]
+    assert later["text"] == buy
+    assert branches["elnock:buy-jars"] == later["steps"]
     asked = branches["elnock:ask-equipment"]
     assert asked[0] == {"player": ask}
     assert texts(asked[-1]) == [wheat, thanks]
