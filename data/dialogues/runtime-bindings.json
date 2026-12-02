@@ -917,5 +917,33 @@
         "variant": "standard-dialogue"
       }
     }
+  },
+  "Secrets of the North": {
+    "structure": {
+      "revision": 15263404,
+      "lines": [
+        {
+          "line": 473,
+          "sha256": "8a32f9a38ed47c63858b0c90fe5db51d831d7ad575d32cccd6fa1b4e34afadb9",
+          "depth": 2
+        },
+        {
+          "line": 499,
+          "sha256": "f4e990b4fcbe9428e054b0e4537b5dcd5817e1fd55036d7b0801029e588849c1",
+          "depth": 2
+        },
+        {
+          "line": 523,
+          "sha256": "20ddbf22ea8c571fd4fac6c1fef2f41d77bda065d8809a1914e1f410b14bd972",
+          "depth": 2
+        }
+      ]
+    },
+    "navigation": {
+      "Transcript:Secrets of the North#on-the-trail-talking-to-hazeel-after-he-is-summoned/node:ddc331e2775be408": {
+        "expected": "above",
+        "at": "Transcript:Secrets of the North#on-the-trail-talking-to-hazeel-alomone/node:7554b07d6ec25fce"
+      }
+    }
   }
 }

@@ -54787,21 +54787,6 @@
       "raw": "{{tact|other}}"
     },
     {
-      "line": 205,
-      "reason": "Unresolved dialogue reference",
-      "raw": "{{tact|above}}"
-    },
-    {
-      "line": 207,
-      "reason": "Unresolved dialogue reference",
-      "raw": "{{tact|above}}"
-    },
-    {
-      "line": 209,
-      "reason": "Unresolved dialogue reference",
-      "raw": "{{tact|below}}"
-    },
-    {
       "line": 215,
       "reason": "Unresolved dialogue reference",
       "raw": "{{tact|other}}"
@@ -54992,39 +54977,29 @@
       "raw": "{{tact|other}}"
     },
     {
-      "line": 834,
+      "line": 838,
       "reason": "Unresolved dialogue reference",
       "raw": "{{tact|above}}"
     },
     {
-      "line": 893,
+      "line": 897,
       "reason": "Unresolved dialogue reference",
       "raw": "{{tact|other}}"
     },
     {
-      "line": 912,
+      "line": 916,
       "reason": "Unresolved dialogue reference",
       "raw": "{{tact|other}}"
     },
     {
-      "line": 984,
+      "line": 988,
       "reason": "Unresolved dialogue reference",
       "raw": "{{tact|other}}"
     },
     {
-      "line": 997,
+      "line": 1001,
       "reason": "Unresolved dialogue reference",
       "raw": "{{tact|other}}"
-    },
-    {
-      "line": 1007,
-      "reason": "Unresolved dialogue reference",
-      "raw": "{{tact|above}}"
-    },
-    {
-      "line": 1009,
-      "reason": "Unresolved dialogue reference",
-      "raw": "{{tact|above}}"
     },
     {
       "line": 1011,
@@ -55037,29 +55012,29 @@
       "raw": "{{tact|above}}"
     },
     {
-      "line": 1094,
-      "reason": "Unresolved dialogue reference",
-      "raw": "{{tact|other}}"
-    },
-    {
-      "line": 1102,
-      "reason": "Unresolved dialogue reference",
-      "raw": "{{tact|other}}"
-    },
-    {
-      "line": 1117,
-      "reason": "Unresolved dialogue reference",
-      "raw": "{{tact|other}}"
-    },
-    {
-      "line": 1126,
+      "line": 1015,
       "reason": "Unresolved dialogue reference",
       "raw": "{{tact|above}}"
     },
     {
-      "line": 1128,
+      "line": 1017,
       "reason": "Unresolved dialogue reference",
       "raw": "{{tact|above}}"
+    },
+    {
+      "line": 1098,
+      "reason": "Unresolved dialogue reference",
+      "raw": "{{tact|other}}"
+    },
+    {
+      "line": 1106,
+      "reason": "Unresolved dialogue reference",
+      "raw": "{{tact|other}}"
+    },
+    {
+      "line": 1121,
+      "reason": "Unresolved dialogue reference",
+      "raw": "{{tact|other}}"
     },
     {
       "line": 1130,
@@ -55072,7 +55047,12 @@
       "raw": "{{tact|above}}"
     },
     {
-      "line": 1218,
+      "line": 1134,
+      "reason": "Unresolved dialogue reference",
+      "raw": "{{tact|above}}"
+    },
+    {
+      "line": 1136,
       "reason": "Unresolved dialogue reference",
       "raw": "{{tact|above}}"
     },
@@ -55082,12 +55062,17 @@
       "raw": "{{tact|above}}"
     },
     {
-      "line": 1228,
+      "line": 1226,
       "reason": "Unresolved dialogue reference",
       "raw": "{{tact|above}}"
     },
     {
-      "line": 1230,
+      "line": 1232,
+      "reason": "Unresolved dialogue reference",
+      "raw": "{{tact|above}}"
+    },
+    {
+      "line": 1234,
       "reason": "Unresolved dialogue reference",
       "raw": "{{tact|above}}"
     }

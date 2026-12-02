@@ -6048,5 +6048,55 @@
         "text": "* '''Wizard Cromperty:''' Hello there. My name is Cromperty. I am a wizard, and an inventor."
       }
     ]
+  },
+  "Secrets of the North": {
+    "revision": 15263404,
+    "reason": "The guard's report as RSProx recording 1694 sends it (ticks 6097-6125): one menu of the findings not just given, 'I have to go.' and, once all three are told, 'I think that's everything.'. The Wiki writes that menu twice, the second time as 'same as above' and 'below' options with no bodies of their own, which the export merges into one menu with duplicate entries; they are dropped. Asked again after being sent to the family, the guard says a line the Wiki lacks (tick 6699), added as its own section.",
+    "sources": [
+      "RSProx recording 1694 (revision 226, https://rsprox.net/database), ticks 6097-6125 and 6699",
+      "Transcript:Secrets of the North revision 15263404 as cached; all other lines are parsed unchanged"
+    ],
+    "lines": [
+      {
+        "line": 204,
+        "sha256": "9dd754b70bf0a859be5ad2bf56f3efa934fb8fcecb3c1d16da639ba187a3a6f9",
+        "text": ""
+      },
+      {
+        "line": 205,
+        "sha256": "b52bb5d100ee6282ed6365db2c951124d0784898daa165f59701c1d17f02d08b",
+        "text": ""
+      },
+      {
+        "line": 206,
+        "sha256": "2ac9600732548de18bc20838150d9e0f6d650afd25450bb0039c10f9de6dc8a0",
+        "text": ""
+      },
+      {
+        "line": 207,
+        "sha256": "b52bb5d100ee6282ed6365db2c951124d0784898daa165f59701c1d17f02d08b",
+        "text": ""
+      },
+      {
+        "line": 208,
+        "sha256": "ea8de6334e49a10b7b9ef15039cf2d71cc1ae29bf1af9711a6529557fff8c2ac",
+        "text": ""
+      },
+      {
+        "line": 209,
+        "sha256": "620540fea892d1a4cdfece9f1ade873bce4c0f7e2164c5573cda34f7ceb79b71",
+        "text": ""
+      },
+      {
+        "line": 764,
+        "sha256": "873912ae5254d5ce297dcd9dd6fc46041a2165ed4f474edaf927315bfa4c9f60",
+        "insert_before": [
+          "===Talking to the Carnillean guard after being allowed to question the family===",
+          "* '''Guard:''' Hello there. If you wish to ask some questions, you'll find Lady Carnillean and Philipe just inside. There's also Claus, who's down in the kitchen.",
+          "* {{tact|end}}",
+          ""
+        ]
+      }
+    ]
   }
 }

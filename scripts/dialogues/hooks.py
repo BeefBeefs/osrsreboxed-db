@@ -128,6 +128,11 @@ def speaker_ids(speaker, participants, identities):
             return sorted(set(identities.get(found[0], ([], set()))[0]))
         if found:
             return []
+    # A disguise, "Dead Wolf (General Khazard)": both are participants, and the one
+    # seen (and whose chathead the game shows) is the name before the parentheses.
+    disguise = re.fullmatch(r"([^()]+?)\s*\(([^()]+)\)", label)
+    if disguise and speaker_ids(disguise[2], participants, identities):
+        return speaker_ids(disguise[1], participants, identities)
     return []
 
 
